@@ -1,0 +1,71 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual environment
+# =========================
+venv/
+env/
+.venv/
+
+# =========================
+# PyInstaller build (kalau nanti bikin EXE)
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Qt / PySide generated files
+# =========================
+*.qmlc
+*.jsc
+*.rcc
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.temp
+
+# =========================
+# Python test cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+
+# =========================
+# Coverage reports
+# =========================
+htmlcov/
+.coverage
+coverage.xml
+
+# =========================
+# Optional: compiled UI files (Qt Designer)
+# =========================
+*.ui.autosave
